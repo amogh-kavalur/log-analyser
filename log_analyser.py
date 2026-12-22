@@ -1,7 +1,6 @@
 import sys
 from pathlib import Path
 
-
 def analyse_log_file(file_path):
 
     log_details = {
@@ -15,19 +14,15 @@ def analyse_log_file(file_path):
 
     try:
         with open(file_path, "r", encoding="utf-8") as log_file:
-
             for line_number, line in enumerate(log_file, start=1):
-
                 line = line.strip()
-
+                
                 if not line:
                     continue
-
                 total_entries += 1
                 parts = line.split()
-
+                
                 if len(parts) >= 3:
-
                     log_level = parts[2]
 
                     if log_level in log_details:
@@ -50,7 +45,6 @@ def analyse_log_file(file_path):
         print(f"Line numbers: {line_numbers}")
 
     print(f"\nTotal log entries: {total_entries}")
-
 
 if __name__ == "__main__":
 
