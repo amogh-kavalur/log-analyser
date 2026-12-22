@@ -44,7 +44,6 @@ if __name__ == "__main__":
         #Exit when required input is missing 
         sys.exit(1)
 
-
 #Get the log file path
     analyse_log_file(Path(sys.argv[1]))
 #Handle file paths & Read arguments passed from terminal 
